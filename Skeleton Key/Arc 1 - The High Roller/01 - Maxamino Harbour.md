@@ -1,6 +1,6 @@
 
 
-# The Scrimshaw Shack
+# The Rusty Anchor
 *Music - 19 Gambling Glottis*
 
 
@@ -34,6 +34,28 @@ Leaving the *Scrimshaw Shack*, you begin to make your way through the dark stree
 # Dock 3
 *Music - 23 Rubacava*
 
-Overlooked by the grand Casino Maximino rising high to the west, this marble harbour has seen it's better years. While maintaining an air of elegance, black stains and dirtying have left it a shadow of what it once was.
+*Overlooked by the grand Casino Maximino rising high to the west, this marble harbour has seen it's better years. While maintaining an air of elegance, black stains and dirtying have left it a shadow of what it once was.*
 
-Docked in this harbour is a grand boat, decorative fin-like sails jutting from its side evoking the designs of the airships of the north. Behind the fins, each side carries a huge wooden wheel to propel the ship at great speed without being reliant on the wind. The vessel is painted red, with beautiful red-tile canopied buildings atop it's deck. You can even see the top of a palm tree on the deck.
+*Docked in this harbour is a grand boat, decorative fin-like sails jutting from its side evoking the designs of the airships of the north. Behind the fins, each side carries a huge wooden wheel to propel the ship at great speed without being reliant on the wind. The vessel is painted red, with beautiful red-tile canopied buildings atop it's deck. You can even see the top of a palm tree on the deck.*
+
+
+# Dead Man's Last Drink
+*Music - 22 Blue Hector*
+
+*This gloomy tavern looms over the harbour from the edge of the dock. It seems a grand place to view the comings and goings of ships in the harbour. Moored close to the tavern, connected to the docks by a sturdy pontoon, is a small barge with a gallows constructed atop the flat platform.* 
+
+
+# Scrimshaw's
+*Music - 23 Rubacava*
+
+*Nestled between two warehouses, this shanty is built in the remains of an old barge. A sign on the mast reads "Scrimshaw's: Tattoo's for the skin-deprived.*
+
+# House of the Roiling Tide
+*Music - 22 Blue Hector*
+
+*A blue domed roof caps this tall white-stone building. Metal lightning-rods rise high around the rim beckoning the grey sky to strike.*
+
+# Lorenzo's
+*Music - 14 Hi-Tone Fandango*
+
+*Easily the tallest building in the harbour, this large hotel stretches the width of the dock. It is brightly lit, with an illuminated sign declaring "Lorenzo's; Hotel and Casino". *
